@@ -1,0 +1,21 @@
+# Minimal Backend Requirements - Smart Civic Issue Reporting System
+# This file contains only the essential dependencies for running the backend without ML features
+
+# FastAPI Framework & Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database & ORM
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# File Handling
+aiofiles==23.2.0
+pillow>=10.1.0
+
+# Data Validation
+pydantic[email]==2.5.0
+
+# HTTP Client
+httpx==0.25.2

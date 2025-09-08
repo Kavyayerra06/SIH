@@ -1,0 +1,162 @@
+# Smart Civic Issue Reporting System - Comprehensive Requirements
+# =================================================================
+# This file contains ALL dependencies for the entire codebase including:
+# - Backend (FastAPI, Database, Authentication)
+# - ML Models (TensorFlow, PyTorch, Scikit-learn)
+# - Data Processing & Analysis
+# - Development & Testing Tools
+# =================================================================
+
+# Core Python Version: Python 3.11+
+
+# =================================================================
+# BACKEND DEPENDENCIES
+# =================================================================
+
+# FastAPI Framework & Server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# Database & ORM
+sqlalchemy==2.0.23
+psycopg2-binary>=2.9.7,<2.9.10
+alembic==1.12.1
+
+# Spatial Database Support (Optional - PostGIS)
+geoalchemy2==0.14.2
+shapely==2.0.2
+geopy==2.4.1
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-decouple==3.8
+
+# Data Validation & Serialization
+pydantic[email]==2.5.0
+pydantic-settings==2.1.0
+
+# File Handling & Storage
+aiofiles==23.2.0
+pillow>=10.1.0
+
+# HTTP Client & CORS
+httpx==0.25.2
+python-cors==1.0.1
+
+# Background Tasks & Notifications
+celery==5.3.4
+redis==5.0.1
+fastapi-mail==1.4.1
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# =================================================================
+# MACHINE LEARNING DEPENDENCIES
+# =================================================================
+
+# Deep Learning Frameworks
+tensorflow>=2.15.0
+keras>=2.15.0
+torch>=2.1.1
+torchvision>=0.16.1
+
+# Traditional Machine Learning
+scikit-learn>=1.3.2
+numpy>=1.24.3
+pandas>=2.1.4
+joblib>=1.3.2
+
+# Computer Vision
+opencv-python>=4.8.1.78
+
+# Natural Language Processing
+nltk>=3.8.1
+transformers>=4.35.2
+
+# Audio Processing (Optional)
+librosa>=0.10.1
+speechrecognition>=3.10.0
+pydub>=0.25.1
+
+# Data Visualization & Analysis
+matplotlib>=3.8.2
+seaborn>=0.13.0
+
+# =================================================================
+# DEVELOPMENT & TESTING
+# =================================================================
+
+# Testing Framework
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+
+# Code Quality & Formatting
+black>=23.11.0
+flake8>=6.1.0
+
+# =================================================================
+# PRODUCTION & DEPLOYMENT (Optional)
+# =================================================================
+
+# Production WSGI/ASGI Server (Alternative to uvicorn)
+gunicorn>=21.2.0
+
+# Monitoring & Metrics (Optional)
+prometheus-client>=0.19.0
+
+# Rate Limiting (Optional)
+slowapi>=0.1.9
+
+# Memory Profiling (Development)
+psutil>=5.9.6
+
+# =================================================================
+# ENVIRONMENT COMPATIBILITY
+# =================================================================
+
+# The following packages are optional and the system will work without them:
+# - python-decouple: Uses os.getenv() fallback
+# - python-jose: JWT features will be disabled
+# - passlib: Password hashing will use basic methods
+# - geoalchemy2: Spatial features will use string storage
+# - librosa/pydub/speechrecognition: Audio features will be disabled
+# - transformers: Advanced NLP features will be disabled
+
+# =================================================================
+# INSTALLATION COMMANDS
+# =================================================================
+
+# Minimal Installation (Core Backend Only):
+# pip install fastapi uvicorn sqlalchemy psycopg2-binary python-multipart aiofiles
+
+# Standard Installation (Backend + Basic ML):
+# pip install -r requirements.txt --no-deps
+# pip install tensorflow scikit-learn numpy pandas opencv-python nltk
+
+# Full Installation (All Features):
+# pip install -r requirements.txt
+
+# Development Installation:
+# pip install -r requirements.txt
+# pip install pytest black flake8
+
+# =================================================================
+# SYSTEM REQUIREMENTS
+# =================================================================
+
+# OS Support: Windows, Linux, macOS
+# Python: 3.11+
+# RAM: 8GB+ (for ML features), 2GB+ (backend only)
+# Disk: 2GB+ for ML models and dependencies
+# Database: PostgreSQL 12+ (with PostGIS for spatial features)
+
+# =================================================================
+# DOCKER REQUIREMENTS (if using containerization)
+# =================================================================
+
+# Base Image: python:3.11-slim
+# System packages needed: libpq-dev, gcc, g++, libgdal-dev (for spatial)
+# Build tools: build-essential, cmake (for some ML dependencies)

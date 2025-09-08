@@ -1,0 +1,16 @@
+# Development Requirements - Smart Civic Issue Reporting System
+# Additional dependencies for development, testing, and code quality
+
+# Testing Framework
+pytest>=7.4.3
+pytest-asyncio>=0.21.1
+
+# Code Quality & Formatting
+black>=23.11.0
+flake8>=6.1.0
+
+# Memory Profiling & Debugging
+psutil>=5.9.6
+
+# Development Server
+uvicorn[standard]>=0.24.0
